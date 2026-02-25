@@ -1266,6 +1266,7 @@ audio {
 
 .cake-cover {
 	margin-top: 50px;
+	margin-bottom: 40px;
 }
 .message {
 	margin-top: 200px;
@@ -1308,3 +1309,91 @@ audio {
     		-webkit-transform: scale(0.9);
     	}
     }*/
+
+
+
+
+	/* Celebration section */
+.celebration {
+  margin-top: 40px;
+  padding-bottom: 80px; /* space above bottom navbar */
+}
+
+.celebration-title {
+  font-family: 'Signika', sans-serif;
+  margin-top: 20px;
+  font-size: 48px;
+}
+
+.celebration-subtitle {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Photo grid */
+.photo-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.celebration-photo {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease;
+}
+
+.celebration-photo:hover {
+  transform: scale(1.03);
+}
+
+/* Confetti animation */
+.confetti-wrap {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  pointer-events: none;
+  height: 0;
+  z-index: 9999;
+}
+
+.confetti {
+  position: absolute;
+  top: -20px;
+  width: 10px;
+  height: 14px;
+  opacity: 0.9;
+  border-radius: 2px;
+  animation: confettiFall 3.5s linear infinite;
+}
+
+/* Different starting positions + delays */
+.confetti-wrap .confetti:nth-child(1)  { left: 5%;  animation-delay: 0s; }
+.confetti-wrap .confetti:nth-child(2)  { left: 12%; animation-delay: 0.4s; }
+.confetti-wrap .confetti:nth-child(3)  { left: 20%; animation-delay: 0.8s; }
+.confetti-wrap .confetti:nth-child(4)  { left: 28%; animation-delay: 0.2s; }
+.confetti-wrap .confetti:nth-child(5)  { left: 36%; animation-delay: 1.0s; }
+.confetti-wrap .confetti:nth-child(6)  { left: 44%; animation-delay: 0.6s; }
+.confetti-wrap .confetti:nth-child(7)  { left: 52%; animation-delay: 1.2s; }
+.confetti-wrap .confetti:nth-child(8)  { left: 60%; animation-delay: 0.3s; }
+.confetti-wrap .confetti:nth-child(9)  { left: 68%; animation-delay: 0.9s; }
+.confetti-wrap .confetti:nth-child(10) { left: 76%; animation-delay: 0.5s; }
+.confetti-wrap .confetti:nth-child(11) { left: 84%; animation-delay: 1.1s; }
+.confetti-wrap .confetti:nth-child(12) { left: 92%; animation-delay: 0.7s; }
+
+/* Color variety (no hard dependency on exact colors) */
+.confetti-wrap .confetti:nth-child(odd)  { background: #ffcc00; }
+.confetti-wrap .confetti:nth-child(even) { background: #ff4d6d; }
+.confetti-wrap .confetti:nth-child(3n)   { background: #4d96ff; }
+.confetti-wrap .confetti:nth-child(4n)   { background: #7CFC00; }
+
+@keyframes confettiFall {
+  0%   { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
